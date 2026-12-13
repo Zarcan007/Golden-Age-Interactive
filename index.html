@@ -345,6 +345,11 @@
                     <span class="text-yellow-400">→</span>
                 </button>
 
+                <!-- Golden AntiMalvare 2K -->
+                <button onclick="navigatePage('antimalvare')" class="w-full flex items-center justify-between px-4 py-3 rounded-xl text-left border border-transparent hover:border-yellow-500/40 hover:bg-white/5 transition-all group">
+                    <div class="flex items-center gap-3.5"><span class="p-2 rounded-lg bg-yellow-500/15 text-yellow-400">◎</span><div><div class="font-bold text-gray-100 group-hover:text-yellow-300">Golden AntiMalvare 2K</div><div class="text-xs text-gray-400">Security & Malware Scanner</div></div></div><span class="text-yellow-400">→</span>
+                </button>
+
                 <!-- Kids' Entertainment (Coloring Book) -->
                 <button onclick="navigatePage('kids')" class="w-full flex items-center justify-between px-4 py-3 rounded-xl text-left border border-transparent hover:border-yellow-500/40 hover:bg-white/5 transition-all group">
                     <div class="flex items-center gap-3.5">
@@ -661,6 +666,7 @@
                 <button onclick="switchDivision('television')" id="tab-television" class="div-tab px-6 py-3 rounded-xl text-xs sm:text-sm font-bold border dynamic-border bg-black/70 text-yellow-300 hover:bg-white/10 transition-all">Television (Series)</button>
                 <button onclick="switchDivision('goldeniso')" id="tab-goldeniso" class="div-tab px-6 py-3 rounded-xl text-xs sm:text-sm font-bold border dynamic-border bg-black/70 text-yellow-300 hover:bg-white/10 transition-all">GoldenISO</button>
                 <button onclick="switchDivision('ai')" id="tab-ai" class="div-tab px-6 py-3 rounded-xl text-xs sm:text-sm font-bold border dynamic-border bg-black/70 text-yellow-300 hover:bg-white/10 transition-all">Golden Age AI (Beta)</button>
+                <button onclick="switchDivision('antimalvare')" id="tab-antimalvare" class="div-tab px-6 py-3 rounded-xl text-xs sm:text-sm font-bold border dynamic-border bg-black/70 text-yellow-300 hover:bg-white/10 transition-all">Golden AntiMalvare 2K</button>
                 <button onclick="switchDivision('kids')" id="tab-kids" class="div-tab px-6 py-3 rounded-xl text-xs sm:text-sm font-bold border dynamic-border bg-black/70 text-yellow-300 hover:bg-white/10 transition-all">Kids' Entertainment</button>
             </div>
 
@@ -830,7 +836,50 @@
                 </div>
             </div>
 
-            <!-- DIVISION 5: KIDS' ENTERTAINMENT (INTERACTIVE COLORING BOOK + COMING SOON) -->
+            <!-- DIVISION 5: GOLDEN ANTIMALVARE 2K -->
+            <div id="panel-antimalvare" class="div-panel hidden dynamic-card rounded-3xl p-8 sm:p-12 space-y-8">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b dynamic-border pb-6">
+                    <div>
+                        <span class="text-xs font-tech font-bold tracking-widest uppercase text-yellow-400">Security Software • Windows & Linux</span>
+                        <h3 class="font-display text-2xl sm:text-4xl font-black text-white mt-1 flex items-center gap-3">
+                            Golden AntiMalvare 2K
+                            <span class="px-3 py-1 rounded-full bg-yellow-400 text-black text-xs font-tech font-black tracking-wider">BETA • v0.4.0</span>
+                        </h3>
+                    </div>
+                    <span class="text-xs font-tech text-yellow-300 px-4 py-2 rounded-full bg-yellow-500/10 border border-yellow-400/35">Beta Release Available</span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4">
+                        <h4 class="font-display text-2xl font-bold text-yellow-300">Lightweight Desktop Protection for Windows & Linux</h4>
+                        <p class="text-sm sm:text-base text-gray-300 leading-relaxed">
+                            Golden AntiMalvare 2K is a lightweight desktop file scanner with a gold-and-black interface. It combines signature-based detection with heuristic checks and local scanning tools for everyday file security.
+                        </p>
+                        <div class="p-4 rounded-2xl bg-black/90 border border-yellow-500/30 font-tech text-xs text-yellow-200 break-all">
+                            Repository: <span class="text-yellow-400">https://github.com/Zarcan007/golden-antimalvare-2K</span>
+                        </div>
+                        <div class="pt-2 flex flex-wrap gap-4">
+                            <a href="https://github.com/Zarcan007/golden-antimalvare-2K" target="_blank" rel="noopener noreferrer" class="dynamic-btn inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl text-xs sm:text-sm">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                                Open Golden AntiMalvare 2K
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 p-6 rounded-2xl bg-black/90 border border-yellow-500/30 space-y-3">
+                        <div class="text-xs font-tech font-bold text-yellow-400 uppercase tracking-widest">Release Highlights</div>
+                        <ul class="space-y-2.5 text-xs sm:text-sm text-gray-300">
+                            <li class="flex items-start gap-2"><span class="text-yellow-400">◆</span><span>Golden AntiMalvare 2K v0.4.0</span></li>
+                            <li class="flex items-start gap-2"><span class="text-yellow-400">◆</span><span>Lightweight desktop file scanner with a gold-and-black interface</span></li>
+                            <li class="flex items-start gap-2"><span class="text-yellow-400">◆</span><span>File and folder scanning, signature-based detection, heuristic checks, ZIP archive inspection, optional folder monitoring, and quarantine</span></li>
+                            <li class="flex items-start gap-2"><span class="text-yellow-400">◆</span><span>Windows: Download and run GoldenAntiMalvare2KSetup.exe</span></li>
+                            <li class="flex items-start gap-2"><span class="text-yellow-400">◆</span><span>Linux: Install the Debian package with sudo apt install ./golden-antimalvare-2k_0.4.0_all.deb</span></li>
+                            <li class="flex items-start gap-2"><span class="text-yellow-400">◆</span><span>Detection depends on included signatures and heuristic rules. This early-stage scanner is not a replacement for a mature antivirus product.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DIVISION 6: KIDS' ENTERTAINMENT (INTERACTIVE COLORING BOOK + COMING SOON) -->
             <div id="panel-kids" class="div-panel hidden dynamic-card rounded-3xl p-8 sm:p-12 space-y-8">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b dynamic-border pb-6">
                     <div>
@@ -898,6 +947,7 @@
                 <button onclick="navigatePage('television')" class="hover:text-yellow-400 transition-colors">Television</button>
                 <button onclick="navigatePage('goldeniso')" class="hover:text-yellow-400 transition-colors">GoldenISO</button>
                 <button onclick="navigatePage('ai')" class="hover:text-yellow-400 transition-colors">Golden Age AI (Beta)</button>
+                <button onclick="navigatePage('antimalvare')" class="hover:text-yellow-400 transition-colors">Golden AntiMalvare 2K</button>
                 <button onclick="navigatePage('kids')" class="hover:text-yellow-400 transition-colors">Kids' Entertainment</button>
             </div>
             <div class="text-xs text-gray-500">© 2026 Golden Age Interactive Inc. All Rights Reserved.</div>
@@ -926,6 +976,7 @@
                         <option>Television — Original Series</option>
                         <option>GoldenISO Operating System</option>
                         <option>Golden Age AI (Beta)</option>
+                        <option>Golden AntiMalvare 2K</option>
                         <option>Kids' Entertainment — Coloring Book</option>
                     </select>
                 </div>
@@ -1375,7 +1426,7 @@
         const pageTargets = {
             tetherbook: 'tetherbook-section', neonverse: 'neonverse-section', comics: 'comics-section',
             gaming: 'panel-gaming', television: 'panel-television', goldeniso: 'panel-goldeniso',
-            ai: 'panel-ai', kids: 'panel-kids'
+            ai: 'panel-ai', antimalvare: 'panel-antimalvare', kids: 'panel-kids'
         };
         function navigatePage(pageName) {
             closeSidebar();
@@ -1396,7 +1447,11 @@
                 document.querySelectorAll('.div-panel').forEach(panel => { if (panel !== target) panel.classList.add('hidden'); });
                 const banner = document.createElement('div');
                 banner.className = 'page-coming-soon';
-                banner.textContent = pageName === 'ai' ? 'Local AI • Coming Soon — Beta repository available below' : 'Coming Soon';
+                banner.textContent = pageName === 'ai'
+                    ? 'Local AI • Coming Soon — Beta repository available below'
+                    : pageName === 'antimalvare'
+                        ? 'Beta Release Available'
+                        : 'Coming Soon';
                 target.prepend(banner);
                 switchDivision(pageName);
                 target.classList.add('page-active');
@@ -1417,7 +1472,7 @@
             const activePanel = document.getElementById('panel-' + divName);
             if (activePanel) activePanel.classList.remove('hidden');
 
-            ['gaming', 'television', 'goldeniso', 'ai', 'kids'].forEach(name => {
+            ['gaming', 'television', 'goldeniso', 'ai', 'antimalvare', 'kids'].forEach(name => {
                 const btn = document.getElementById('tab-' + name);
                 if (!btn) return;
                 if (name === divName) {
