@@ -70,10 +70,62 @@
             -webkit-text-fill-color: transparent !important;
         }
 
-        .brand-crest-box {
-            border-color: rgba(255, 26, 46, 0.65) !important;
-            box-shadow: 0 0 22px rgba(255, 26, 46, 0.32) !important;
-            background: linear-gradient(135deg, rgba(255, 26, 46, 0.22), rgba(0, 0, 0, 0.9)) !important;
+        .brand-mark {
+            position: relative;
+            display: grid;
+            place-items: center;
+            flex: 0 0 auto;
+            width: 44px;
+            height: 44px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 62, 82, 0.85);
+            border-radius: 13px;
+            background: radial-gradient(circle at 50% 35%, rgba(255, 26, 46, 0.3), #090609 72%);
+            box-shadow: 0 0 20px rgba(255, 26, 46, 0.24), inset 0 0 14px rgba(255, 26, 46, 0.12);
+        }
+
+        .brand-mark::before {
+            position: absolute;
+            inset: 7px;
+            border: 1px solid rgba(255, 118, 133, 0.65);
+            border-radius: 7px;
+            content: "";
+            transform: rotate(45deg);
+        }
+
+        .brand-mark-letter {
+            position: relative;
+            z-index: 1;
+            color: #fff0f2;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            line-height: 1;
+            text-shadow: 0 0 8px rgba(255, 60, 80, 0.9);
+        }
+
+        .brand-wordmark {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            line-height: 1;
+        }
+
+        .brand-wordmark-main {
+            color: #fff1f3;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-shadow: 0 0 12px rgba(255, 26, 46, 0.35);
+        }
+
+        .brand-wordmark-sub {
+            color: #ff6b7b;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.58rem;
+            font-weight: 700;
+            letter-spacing: 0.26em;
         }
 
         /* Dynamic Accent Text & Surfaces */
@@ -209,17 +261,11 @@
 
                 <!-- Neon Interactive brand identity -->
                 <a href="#" onclick="navigatePage('home'); return false" class="flex items-center gap-3.5 group focus:outline-none">
-                    <div class="w-11 h-11 rounded-xl brand-crest-box border flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
-                        <svg class="w-6 h-6" viewBox="0 0 32 32" fill="none">
-                            <path d="M16 2.5L28.5 9.8V22.2L16 29.5L3.5 22.2V9.8L16 2.5Z" stroke="#FF1A2E" stroke-width="2" stroke-linejoin="round"/>
-                            <path d="M16 7.5L22.5 14L16 24.5L9.5 14L16 7.5Z" fill="rgba(255,26,46,0.35)" stroke="#FFB3BE" stroke-width="1.4"/>
-                            <circle cx="16" cy="14.5" r="2.2" fill="#FFECEF"/>
-                        </svg>
-                    </div>
-                    <div>
-                        <span class="font-display font-extrabold text-base sm:text-xl tracking-wider brand-logo-red block leading-none">NEON</span>
-                        <span class="text-[10px] sm:text-xs tracking-[0.3em] text-red-400 uppercase font-bold mt-1 block">INTERACTIVE</span>
-                    </div>
+                    <span class="brand-mark transition-transform duration-300 group-hover:scale-105" aria-hidden="true"><span class="brand-mark-letter">N</span></span>
+                    <span class="brand-wordmark" aria-label="Neon Interactive">
+                        <span class="brand-wordmark-main">NEON</span>
+                        <span class="brand-wordmark-sub">INTERACTIVE</span>
+                    </span>
                 </a>
             </div>
 
@@ -355,31 +401,13 @@
                     </div>
                 </button>
 
-                <!-- Neon Interactive emblem -->
-                <a href="#" onclick="navigatePage('home'); return false" class="flex items-center gap-3.5 group focus:outline-none">
-                    <div class="relative px-3.5 py-2 rounded-xl brand-crest-box border flex flex-col items-center justify-center transition-transform duration-300 group-hover:scale-105 overflow-hidden">
-                        <!-- Neon crest vector -->
-                        <svg class="w-32 sm:w-36 h-10" viewBox="0 0 180 54" fill="none">
-                            <defs>
-                                <linearGradient id="ingotTop" x1="0" y1="0" x2="180" y2="54" gradientUnits="userSpaceOnUse">
-                                    <stop offset="0%" stop-color="#FFD6DC"/>
-                                    <stop offset="45%" stop-color="#FF1A2E"/>
-                                    <stop offset="100%" stop-color="#6B000D"/>
-                                </linearGradient>
-                                <linearGradient id="ingotBevel" x1="0" y1="0" x2="0" y2="54" gradientUnits="userSpaceOnUse">
-                                    <stop offset="0%" stop-color="#FF8A98"/>
-                                    <stop offset="100%" stop-color="#6B000D"/>
-                                </linearGradient>
-                            </defs>
-                            <!-- Outer Trapezoid Gold Bullion Bar -->
-                            <polygon points="16,4 164,4 176,50 4,50" fill="url(#ingotBevel)" stroke="#FFD6DC" stroke-width="1.5"/>
-                            <!-- Inner Embossed Ingot Face -->
-                            <polygon points="24,10 156,10 165,44 15,44" fill="url(#ingotTop)" stroke="#6B000D" stroke-width="1"/>
-                            <!-- Stamped Bullion Typography -->
-                            <text x="90" y="25" text-anchor="middle" fill="#240006" font-family="Cinzel, serif" font-weight="900" font-size="9.5" letter-spacing="1">NEON</text>
-                            <text x="90" y="38" text-anchor="middle" fill="#41000C" font-family="Space Grotesk, sans-serif" font-weight="800" font-size="8.2" letter-spacing="2.4">INTERACTIVE</text>
-                        </svg>
-                    </div>
+                <!-- Neon Interactive wordmark -->
+                <a href="#" onclick="navigatePage('home'); return false" class="flex items-center gap-3 group focus:outline-none">
+                    <span class="brand-mark" aria-hidden="true"><span class="brand-mark-letter">N</span></span>
+                    <span class="brand-wordmark">
+                        <span class="brand-wordmark-main">NEON</span>
+                        <span class="brand-wordmark-sub">INTERACTIVE</span>
+                    </span>
                 </a>
             </div>
         </div>
@@ -736,7 +764,7 @@
                         <span class="text-xs font-tech font-bold tracking-widest uppercase text-red-400">Artificial Intelligence Research & Open Source</span>
                         <h3 class="font-display text-2xl sm:text-4xl font-black text-white mt-1 flex items-center gap-3">
                             Neon AI
-                            <span class="px-3 py-1 rounded-full bg-red-400 text-black text-xs font-tech font-black tracking-wider">BETA • v0.1.7</span>
+                            <span class="px-3 py-1 rounded-full bg-red-400 text-black text-xs font-tech font-black tracking-wider">BETA • v0.0.1</span>
                         </h3>
                     </div>
                     <span class="text-xs font-tech text-red-300 px-4 py-2 rounded-full bg-red-500/10 border border-red-400/35">Public Beta Release Available</span>
@@ -746,25 +774,23 @@
                     <div class="lg:col-span-7 space-y-4">
                         <h4 class="font-display text-2xl font-bold text-red-300">Next-Generation Autonomous Intelligence — Now in Beta</h4>
                         <p class="text-sm sm:text-base text-gray-300 leading-relaxed">
-                            Built for developers, creators, and neonOS users. Download the open-source <strong class="text-red-300">Neon AI Beta</strong> from its GitHub repository to explore local reasoning models, code synthesis, and multimodal workflows.
+                            Neon AI is a local artificial intelligence application. Visit its GitHub repository for the latest source code, setup instructions, and supported model details.
                         </p>
                         <div class="p-4 rounded-2xl bg-black/90 border border-red-500/30 font-tech text-xs text-red-200 break-all">
-                            Repository: <span class="text-red-400">https://github.com/goldenage-interactive/goldenage-ai</span>
+                            Repository: <span class="text-red-400">https://github.com/Zarcan007/Neon-ai</span>
                         </div>
                         <div class="pt-2 flex flex-wrap gap-4">
-                            <a href="https://github.com/goldenage-interactive/goldenage-ai" target="_blank" rel="noopener noreferrer" class="dynamic-btn inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl text-xs sm:text-sm">
+                            <a href="https://github.com/Zarcan007/Neon-ai" target="_blank" rel="noopener noreferrer" class="dynamic-btn inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl text-xs sm:text-sm">
                                 <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-                                Download Neon AI (Beta)
+                                View Neon AI on GitHub
                             </a>
                         </div>
                     </div>
                     <div class="lg:col-span-5 p-6 rounded-2xl bg-black/90 border border-red-500/30 space-y-3">
                         <div class="text-xs font-tech font-bold text-red-400 uppercase tracking-widest">Beta Release Highlights</div>
                         <ul class="space-y-2.5 text-xs sm:text-sm text-gray-300">
-                            <li class="flex items-start gap-2"><span class="text-red-400">◆</span><span>New Features</span></li>
-                            <li class="flex items-start gap-2"><span class="text-red-400">◆</span><span>New Offline Knowledge Packs</span></li>
-                            <li class="flex items-start gap-2"><span class="text-red-400">◆</span><span>Safety and Privacy</span></li>
-                            <li class="flex items-start gap-2"><span class="text-red-400">◆</span><span>Improvements and Fixes</span></li>
+                            <li class="flex items-start gap-2"><span class="text-red-400">◆</span><span>Ollama Support</span></li>
+                            <li class="flex items-start gap-2"><span class="text-red-400">◆</span><span>Qwen Support</span></li>
                         </ul>
                     </div>
                 </div>
